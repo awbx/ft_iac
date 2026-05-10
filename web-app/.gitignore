@@ -6,3 +6,8 @@ dist
 /test-results/
 /playwright-report/
 /playwright/.cache/
+
+
+# ignore .DS_Store files
+
+**/.DS_Store
