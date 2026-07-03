@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is gitignored.
+
+# --- mandatory ---
+region      = "EU"      # EU | US | AS
+size        = "small"   # small | medium | large
+alert_email = "you@example.com"
+
+# --- bonus: HTTPS ---
+# Uncomment + fill to serve the app over HTTPS on a custom domain.
+# Requires a Route53 hosted zone you control.
+# domain_name    = "todo.example.com"
+# hosted_zone_id = "Z1234567890ABC"
+
+# --- bonus: multi-region ---
+# Uncomment to deploy a second copy of the app in another region.
+# Doubles compute + ALB cost. Database stays in the primary region.
+# secondary_region = "US"
